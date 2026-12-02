@@ -14,7 +14,7 @@
 - **Ad Soyad:** [Hatip Uğur]
 - **Öğrenci Numarası:** [202307012023]
 - **Ana Sorumluluk:** [ Bağlı liste (Linked List) yapısını temel alarak Stack ve Queue veri yapılarının geliştirilmesi.]
-- **Yazdığı Fonksiyonlar / Dosyalar:**
+ **Yazdığı Fonksiyonlar / Dosyalar:**
   - [Fonksiyon veya dosya isimleri]
 - **Test Ettiği Bölümler:**
   - [Test ettiği fonksiyonlar veya modüller]
