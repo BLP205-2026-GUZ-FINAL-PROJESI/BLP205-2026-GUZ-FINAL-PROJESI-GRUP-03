@@ -41,11 +41,11 @@
 - **Ortak Çalışmalar:** [Diğer üyelerle yaptığı ortak çalışmalar]
 
 ### 4. Grup Üyesi
-- **Ad Soyad:** [Ad Soyad]
-- **Öğrenci Numarası:** [Öğrenci No]
-- **Ana Sorumluluk:** [Sorumlu olduğu modül veya bölüm]
+- **Ad Soyad:** [onuralp mert ]
+- **Öğrenci Numarası:** [202507012111]
+- **Ana Sorumluluk:** [3.modul]
 - **Yazdığı Fonksiyonlar / Dosyalar:**
-  - [Fonksiyon veya dosya isimleri]
+  - [dizi üzerinde bubble sort insertion sort quick sort ve binary search]
 - **Test Ettiği Bölümler:**
   - [Test ettiği fonksiyonlar veya modüller]
 - **Ortak Çalışmalar:** [Diğer üyelerle yaptığı ortak çalışmalar]
