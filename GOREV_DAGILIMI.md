@@ -31,9 +31,9 @@
 - **Ortak Çalışmalar:** [Diğer üyelerle yaptığı ortak çalışmalar]
 
 ### 3. Grup Üyesi
-- **Ad Soyad:** [Ad Soyad]
-- **Öğrenci Numarası:** [Öğrenci No]
-- **Ana Sorumluluk:** [Sorumlu olduğu modül veya bölüm]
+- **Ad Soyad:** [Egemen Dinç]
+- **Öğrenci Numarası:** [202207012039]
+- **Ana Sorumluluk:** [Modul 4: Graph (Graf), BFS, DFS ve Dijkstra]
 - **Yazdığı Fonksiyonlar / Dosyalar:**
   - [Fonksiyon veya dosya isimleri]
 - **Test Ettiği Bölümler:**
