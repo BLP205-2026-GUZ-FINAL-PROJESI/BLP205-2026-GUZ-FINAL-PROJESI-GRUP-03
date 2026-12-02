@@ -21,9 +21,9 @@
 - **Ortak Çalışmalar:** [Diğer üyelerle yaptığı ortak çalışmalar]
 
 ### 2. Grup Üyesi
-- **Ad Soyad:** [Ad Soyad]
-- **Öğrenci Numarası:** [Öğrenci No]
-- **Ana Sorumluluk:** [Sorumlu olduğu modül veya bölüm]
+- **Ad Soyad:** [Mecit Şahin]
+- **Öğrenci Numarası:** [202507012095]
+- **Ana Sorumluluk:** [Çift yönlü doğrusal bağlı liste (kitap kataloğu), tek yönlü dairesel bağlı liste (duyurular), dosyaya yazma ve dosyadan okuma. ]
 - **Yazdığı Fonksiyonlar / Dosyalar:**
   - [Fonksiyon veya dosya isimleri]
 - **Test Ettiği Bölümler:**
