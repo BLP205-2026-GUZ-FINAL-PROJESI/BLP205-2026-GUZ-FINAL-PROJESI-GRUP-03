@@ -15,9 +15,22 @@
 - **Öğrenci Numarası:** [202307012023]
 - **Ana Sorumluluk:** [ Bağlı liste (Linked List) yapısını temel alarak Stack ve Queue veri yapılarının geliştirilmesi.]
  **Yazdığı Fonksiyonlar / Dosyalar:**
-  - [Fonksiyon veya dosya isimleri]
+  - [
+Modul2.cpp
+
+Modul2.h
+
+Stack sınıfı ve fonksiyonları (Push, Pop, Peek, Top, Display, IsEmpty)
+
+Queue sınıfı ve fonksiyonları (Enqueue, Dequeue, Display, IsEmpty)
+
+Modul2Menu() fonksiyonu]
 - **Test Ettiği Bölümler:**
-  - [Test ettiği fonksiyonlar veya modüller]
+  - [**Test Ettiği Bölümler:**
+- Stack (Yığın) veri yapısı fonksiyonları
+- Queue (Kuyruk) veri yapısı fonksiyonları
+- Eleman ekleme ve silme işlemleri
+- Stack ve Queue yapılarının boş olup olmadığının kontrolü]
 - **Ortak Çalışmalar:** [Diğer üyelerle yaptığı ortak çalışmalar]
 
 ### 2. Grup Üyesi
