@@ -1,0 +1,54 @@
+# ÇALIŞMA VE TEST RAPORU
+
+**Ad Soyad:** Hatip Uğur  
+**Proje:** Kampüs Kütüphanesi ve Öğrenci Hizmetleri Otomasyonu  
+**Ders:** Veri Yapıları
+
+## 1. Yapılan Çalışmalar
+
+Grup üyelerinin hazırladığı modüller bir araya getirilerek ortak proje yapısı oluşturulmuştur.
+
+Bu süreçte:
+- Modüllerin ana programa entegrasyonu gerçekleştirildi.
+- `.cpp` ve `.h` dosyaları düzenlendi.
+- Modüllerin ana menü üzerinden birbirleriyle uyumlu çalışması sağlandı.
+- Dosyalar arasındaki bağlantılar ve fonksiyon çağrıları kontrol edildi.
+
+## 2. Kişisel Sorumluluk Alanım
+
+Projenin 2. modülünde Stack ve Queue veri yapıları kullanılmıştır.
+
+Bu modülde:
+- Stack kullanılarak işlem geçmişi oluşturuldu.
+- Son eklenen işlemi görüntüleme ve silme işlemleri gerçekleştirildi.
+- Queue kullanılarak kitap bekleyen öğrenciler için bekleme listesi oluşturuldu.
+- Öğrenci ekleme, sıradaki öğrenciyi çıkarma ve listeleme işlemleri gerçekleştirildi.
+
+## 3. Proje Entegrasyonu
+
+Grup üyelerinin hazırladığı modüller ana program içerisinde birleştirildi.
+
+Ana menü üzerinden dört farklı modüle erişim sağlandı:
+
+1. Kitap Kayıt ve Katalog İşlemleri
+2. Öğrenci İşlem ve Bekleme Sistemi
+3. Kitap Sıralama ve Arama İşlemleri
+4. Kampüs İçi Rota İşlemleri
+
+## 4. Test İşlemleri
+
+Entegrasyon sonrasında proje üzerinde derleme ve çalışma testleri gerçekleştirildi.
+
+Yapılan kontroller:
+- Proje hatasız şekilde derlendi.
+- Kitap ekleme ve listeleme işlemleri test edildi.
+- Stack ve Queue işlemleri test edildi.
+- Sıralama algoritmaları ve kitap arama işlemleri test edildi.
+- BFS, DFS ve Dijkstra algoritmaları kontrol edildi.
+- Modüllerden ana menüye dönüş işlemleri test edildi.
+
+## 5. Sonuç
+
+Projenin modülleri birleştirilmiş, gerekli düzenlemeler yapılmış ve son testler başarıyla tamamlanmıştır.
+
+Proje çalışır durumda olup GitHub deposuna yüklenmeye hazırdır.
